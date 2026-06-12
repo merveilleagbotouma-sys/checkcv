@@ -1,0 +1,885 @@
+body {
+  margin: 0;
+  padding: 0;
+  padding-top: 100px; /* Crée l'espace pour la nav-bar fixe */
+  background-image: url(bacground.jpg.jpeg);
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.navigation-links {
+    /* --- Changements pour fixer la barre --- */
+    position: fixed;   /* Fixe la barre par rapport à la fenêtre */
+    top: 10;            /* Colle la barre tout en haut */
+    left: 50%;         /* Centre horizontalement */
+    transform: translateX(-50%); /* Ajustement pour le centrage parfait */
+    z-index: 1000;     /* S'assure que la nav passe au-dessus du contenu */
+    
+    /* --- Style de la barre (on garde le même) --- */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255, 255, 255, 0.95); /* Un peu moins transparent pour la lisibilité au scroll */
+    padding: 10px 30px;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Ombre un peu plus forte pour détacher du fond */
+    
+    margin-top: 10px;  /* Petit espace au-dessus pour l'effet "flottant" */
+    width: 90%;
+    max-width: 1200px;
+}
+
+.logo {
+    height: 30px; /* Ajuste selon la taille de ton logo */
+    width: auto;
+}
+
+.links {
+    display: flex;
+    gap: 30px; /* Espace entre les liens de menu */
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-item:hover {
+    color: #0056b3; /* Change de couleur au survol */
+}
+.navigation-links {
+    margin-top: -70px; /* Ajuste cette valeur (ex: -20px) pour la faire monter */
+  
+}
+
+/* Style spécifique pour le bouton Connexion à droite */
+.btn-connexion {
+    text-decoration: none;
+    color: #0056b3;
+    border: 1px solid #0056b3;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.btn-connexion:hover {
+    background-color: #0056b3;
+    color: white;
+}
+.hero {
+  display: flex;
+  justify-content: center; /* Centre horizontalement le groupe texte+carte */
+  align-items: center;     /* Centre verticalement */
+  gap: 50px;               /* Espace entre le texte et l'image */
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;          /* Centre toute la section dans la page */
+  padding: 20px;
+}
+
+.hero .frame {
+  flex: 1;                 /* Prend la place nécessaire à gauche */
+  max-width: 500px;
+}
+
+.hero .image {
+  flex: 1;                 /* Prend la place nécessaire à droite */
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+}
+
+.hero .arrow {
+  position: absolute;
+  top: 370px;
+  left: 650px;
+  width: 5%;
+  height: 50px;
+  background-image: url(Arrow-1.png);
+  background-size: 100% 100%;
+  
+  
+}
+
+
+.hero .img {
+  position: absolute;
+  top: 23px;
+  left: 69px;
+  width: 5px;
+  height: 8px;
+}
+
+.hero .vector-2 {
+  position: absolute;
+  top: 38px;
+  left: 4px;
+  width: 2px;
+  height: 2px;
+}
+
+.hero .vector-3 {
+  position: absolute;
+  top: 33px;
+  left: 72px;
+  width: 1px;
+  height: 2px;
+}
+
+.hero .vector-4 {
+  position: absolute;
+  top: 66px;
+  left: 71px;
+  width: 17px;
+  height: 3px;
+}
+
+.hero .frame {
+  width: 537px;
+  gap: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+
+.hero .div {
+  gap: 12px;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+
+.hero .text-wrapper {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: var(--open-sans-head-h2-bold-font-family);
+  font-weight: var(--open-sans-head-h2-bold-font-weight);
+  color: var(--tokens-text-full-pr-blue-5);
+  font-size: var(--open-sans-head-h2-bold-font-size);
+  letter-spacing: var(--open-sans-head-h2-bold-letter-spacing);
+  line-height: var(--open-sans-head-h2-bold-line-height);
+  font-style: var(--open-sans-head-h2-bold-font-style);
+}
+
+.hero .p {
+  position: relative;
+  align-self: stretch;
+  font-family: var(--open-sans-subtitle-subtitle-1-font-family);
+  font-weight: var(--open-sans-subtitle-subtitle-1-font-weight);
+  color: var(--tokens-text-full-pr-blue-5);
+  font-size: var(--open-sans-subtitle-subtitle-1-font-size);
+  letter-spacing: var(--open-sans-subtitle-subtitle-1-letter-spacing);
+  line-height: var(--open-sans-subtitle-subtitle-1-line-height);
+  font-style: var(--open-sans-subtitle-subtitle-1-font-style);
+}
+
+.hero .button {
+  all: unset;
+  box-sizing: border-box;
+  display: inline-flex;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 12px;
+  position: relative;
+  background-color: #1e8ae9;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.hero .text {
+  position: relative;
+  width: fit-content;
+  font-family: var(--open-sans-button-button-font-family);
+  font-weight: var(--open-sans-button-button-font-weight);
+  color: var(--tokens-text-full-white-duplicate);
+  font-size: var(--open-sans-button-button-font-size);
+  letter-spacing: var(--open-sans-button-button-letter-spacing);
+  line-height: var(--open-sans-button-button-line-height);
+  font-style: var(--open-sans-button-button-font-style);
+}
+
+.hero .image {
+  position: relative;
+  width: 364px;
+  height: 468px;
+  aspect-ratio: 0.78;
+}
+.header-why {
+  text-align: center;
+  /* La marge négative "aspire" le texte vers le haut */
+  margin-top: -90px; 
+  /* L'espace entre le texte et les cartes */
+  margin-bottom: 50px; 
+  width: 100%;
+}
+
+.title-why {
+  margin-top: 0 !important; /* Force la suppression de la marge du navigateur */
+  padding-top: 0;
+  color: #004d80;
+  font-size: 32px;
+  font-weight: 800;
+}
+.why {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+  
+}
+.why {
+  position: relative;
+  width: 100%;
+  min-height: 800px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+
+/* 1. LE CONTENEUR PRINCIPAL */
+.why {
+  position: relative;
+  width: 100%;
+  min-height: 800px;
+  display: flex;
+  justify-content: center; /* Centre tout horizontalement */
+  align-items: center;     /* Centre tout verticalement */
+  padding: 50px 0;
+}
+
+/* 2. LE CERCLE EN ARRIÈRE-PLAN (Group 3) */
+.why .group {
+  position: absolute;
+  width: 600px; 
+  height: 600px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* Centre le cercle pile au milieu */
+  background-image: url("Group\ 3.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: 1; 
+}
+
+/* 3. L'ALIGNEMENT DES CARTES (Façon image c7bd4c) */
+.why .group-2 {
+  position: relative;
+  z-index: 2; /* Passe devant le cercle */
+  display: flex;
+  flex-direction: row; /* Aligne Colonne Gauche | Carte Bleue | Colonne Droite */
+  align-items: center;
+  justify-content: center;
+  gap: 30px; /* Espace entre les blocs */
+}
+
+/* COLONNE GAUCHE & DROITE (Petites cartes blanches) */
+.why .frame-2, .why .frame-7 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* LA GRANDE CARTE CENTRALE BLEUE (.certif) */
+.why .certif {
+  width: 350px; /* Plus large que les autres */
+  height: 550px; /* Plus haute */
+  background-color: #0091d5; /* Ton bleu */
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+.why .img-2 {
+  width: 35px;
+  height: auto;
+}
+.why .certif .img-badge {
+  width: 80px;  /* Ajuste cette valeur pour réduire la taille (ex: 60px ou 80px) */
+  height: auto; /* Garde les proportions de l'image */
+  margin-bottom: 20px; /* Espace entre le badge et le texte en dessous */
+  display: block;
+  margin-top: -20px; 
+  /* Un peu d'espace en bas pour ne pas coller au texte */
+  margin-bottom: 30px;
+}
+/* LES PETITES CARTES BLANCHES */
+.why .frame-3, .why .frame-5, .why .frame-8, .why .frame-10 {
+  width: 260px;
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  
+}
+/* On applique le style bleu aux deux types de boutons des cartes blanches */
+.why .button, 
+.why .button-2 {
+  all: unset;
+  box-sizing: border-box;
+  display: inline-flex;
+  background-color: #0091d5; /* Ton bleu */
+  color: rgb(237, 240, 244) !important;   /* Force le texte en blanc */
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+  border: none;             /* Enlève la bordure grise s'il y en avait une */
+}
+
+/* On s'assure que le texte à l'intérieur du bouton 2 est aussi blanc */
+.why .button-2 .text-2 {
+  color: white !important;
+}
+
+/* Effet au survol pour les deux */
+.why .button:hover, 
+.why .button-2:hover {
+  background-color: #0077b3;
+  transform: translateY(-2px); /* Petit effet de soulèvement */
+}
+/* LE BOUTON DANS LA CARTE CENTRALE (Commencer maintenant) */
+.why .certif .button-white {
+  all: unset;
+  box-sizing: border-box;
+  display: inline-flex;
+  
+  /* Fond blanc pour ressortir sur la carte bleue */
+  background-color: #45b9df; 
+  color: #f0f6f9; /* Texte bleu (le même bleu que ta charte) */
+  
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 25px; /* Un peu d'espace avec le texte au-dessus */
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+/* Effet au survol */
+.why .certif .button-white:hover {
+  background-color: #f0f0f0; /* Devient gris très clair au survol */
+  transform: scale(1.05);    /* Grossit très légèrement */
+}
+/* 1. CONTENEUR PRINCIPAL : Centre tout le bloc dans la page */
+.effectifs {
+  width: 100%;
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  /* --- LE FOND BLANC STYLE IMAGE --- */
+  background-color: #ffffff;      /* Fond blanc pur */
+  border-radius: 40px;            /* Bords arrondis pour tout le bloc */
+  box-shadow: 0 10px 50px rgba(0, 0, 0, 0.05); /* Ombre très légère pour le relief */
+  
+  /* Centrage si la section est dans un conteneur plus large */
+  max-width: 1200px;
+  margin: 40px auto; 
+}
+
+/* 2. BLOC TITRE ET SOUS-TITRE */
+.effectifs .frame {
+  text-align: center;
+  max-width: 800px; /* Évite que le texte ne s'étale trop */
+  margin-bottom: 50px;
+}
+
+.effectifs .text-wrapper {
+  color: #004d73; /* Bleu foncé de l'image */
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.effectifs .vous-connecter-aux {
+  color: #4a7c96; /* Bleu gris pour le sous-titre */
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* 3. RANGÉE DES BADGES (Conteneur "div") */
+.effectifs .div {
+  display: flex;
+  flex-direction: row;    /* Aligne les badges côte à côte */
+  justify-content: center; /* Centre les badges au milieu de la ligne */
+  gap: 25px;              /* Espace entre les badges */
+  flex-wrap: wrap;        /* Pour le mobile : passe à la ligne si besoin */
+}
+
+/* 4. STYLE DES BADGES OVALES (frame-wrapper) */
+.effectifs .frame-wrapper {
+  border: 1.5px solid #0091d5; /* Bordure bleue fine */
+  border-radius: 60px;         /* Forme ovale allongée */
+  padding: 15px 45px;          /* Espace interne important pour l'effet ovale */
+  min-width: 220px;            /* Assure que les badges ont une taille minimale */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+}
+
+/* 5. TEXTE À L'INTÉRIEUR DES BADGES */
+.effectifs .frame-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.effectifs .text-wrapper-2 {
+  color: #0091d5; /* Bleu vif pour les chiffres */
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.effectifs .text-wrapper-3 {
+  color: #4a7c96;
+  font-size: 14px;
+  margin-top: 4px;
+}
+/* 1. SECTION PRINCIPALE */
+.comment-ca-marche {
+  width: 100%;
+  background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 100%);
+  padding: 80px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.comment-ca-marche .div {
+  max-width: 1000px;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 2. TITRE ET BOUTONS DU HAUT */
+.comment-ca-marche .text-wrapper {
+  color: #004d73;
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 30px;
+}
+
+/* Le conteneur qui contient tes deux boutons */
+.comment-ca-marche .frame-2 {
+  display: flex;           /* Active le mode Flexbox */
+  justify-content: center;  /* Centre les boutons horizontalement */
+  align-items: center;      /* Aligne les boutons verticalement */
+  gap: 15px;               /* Espace entre les deux boutons */
+  width: 100%;             /* Obligatoire pour occuper toute la largeur */
+  margin: 20px 0;          /* Ajoute un peu d'espace en haut et en bas */
+}
+
+/* Ton code reste le même, on s'assure juste qu'il n'y ait pas de marges qui décalent */
+.comment-ca-marche .button {
+  background-color: #0091d5;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-block; /* Pour bien prendre en compte les paddings */
+}
+.comment-ca-marche .button-2 {
+  background-color: white;
+  color: #004d73;
+  border: 1px solid #e0e0e0;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* 3. IMAGE DES PERSONNAGES */
+.comment-ca-marche .img {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  margin-bottom: 60px;
+  
+}
+
+/* --- SECTION ÉTAPES --- */
+.comment-ca-marche .frame-3 {
+  width: 100%;
+  max-width: 800px; /* On resserre pour le milieu */
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  
+}
+
+/* Structure d'une ligne (Numéro + Carte) */
+.comment-ca-marche .frame-4, 
+.comment-ca-marche .frame-7 {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centre l'ensemble numéro + carte */
+  gap: 1px;
+  width: 96%;
+  
+}
+
+/* L'EFFET ZIGZAG : On inverse l'ordre pour les étapes 2, 4, 6 */
+/* Cela place le numéro à droite et la carte à gauche */
+.comment-ca-marche .frame-7:nth-child(even) {
+  flex-direction: row-reverse;
+  gap: 2px;
+  
+}
+
+/* STYLE DES CARTES BLANCHES */
+.comment-ca-marche .frame-5, 
+.comment-ca-marche .frame-8 {
+  background: #ffffff;
+  padding: 20px 30px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  width: 100%; /* La carte prend la place restante */
+  max-width: 550px;
+  box-shadow: 0 15px 40px rgba(0, 77, 115, 0.08); /* Ombre portée douce */
+  z-index: 2;
+  text-align: left;
+}
+
+/* LES CHIFFRES GÉANTS (01, 02, etc.) */
+/* On les traite comme des images normales, pas en absolute */
+/* Style commun pour tous les chiffres de fond */
+.element, .element-2, .element-3, .element-4, .element-5 {
+  position: absolute; /* On détache l'image du flux normal */
+  z-index: 0;         /* On la met derrière le texte */
+  opacity: 0.1;       /* Très léger pour l'effet de fond */
+  width: auto;
+  height: 90px;      /* Ajuste la taille de tes chiffres ici */
+  opacity: 500;
+}
+
+/* --- IMAGE 01 (À GAUCHE) --- */
+.element {
+  left: -25px;        /* Décalage vers la gauche */
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* --- IMAGE 02 (À DROITE) --- */
+.element-2 {
+  right: -1px;       /* Décalage vers la DROITE */
+  left: 570px;         /* On annule le placement à gauche */
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* --- IMAGE 03 (À GAUCHE) --- */
+.element-3 {
+  left: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* --- IMAGE 04 (À DROITE) --- */
+.element-4 {
+  right: -20px;
+  left: 570px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* --- IMAGE 05 (À GAUCHE) --- */
+.element-5 {
+  left: -50px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+/* Ajustement des icônes à l'intérieur des cartes */
+.comment-ca-marche .div-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.frame-4, .frame-7 {
+  position: relative; /* Indispensable pour que l'image ne s'échappe pas */
+  display: flex;
+  align-items: center;
+  min-height: 100px; /* Ajuste selon la taille de tes chiffres */
+  gap: 2px;
+}
+/* Cible toutes les icônes vectorielles dans les cartes */
+[class^="vector"] { 
+  width: 40px !important; /* Ajuste cette valeur (ex: 30px pour plus petit) */
+  height: auto !important;
+}
+/* --- ÉTAPES PAIR (2, 4, 6) --- */
+/* On décale la carte vers la droite pour laisser de la place au chiffre */
+.comment-ca-marche .frame-7:nth-child(even) .frame-8 {
+    margin-right: auto !important; /* Pousse la carte vers la droite */
+}
+
+/* --- ÉTAPES IMPAIR (1, 3, 5) --- */
+/* On décale la carte vers la gauche */
+.comment-ca-marche .frame-3 > div:nth-child(odd) .frame-5 {
+    margin-right: 50px !important; /* Pousse la carte vers la gauche */
+}
+/* Style du conteneur global pour tout centrer */
+.main-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 50px 20px;
+    background-color: #f4f9ff; /* Fond très clair comme l'image */
+    min-height: 100vh;
+}
+
+/* Bloc FAQ Bleu */
+.faq-container {
+    background-color: #0087cb;
+    width: 100%;
+    max-width: 850px;
+    border-radius: 35px;
+    padding: 50px;
+    color: white;
+}
+
+.faq-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.category-tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    padding: 5px 15px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.faq-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 5px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    font-size: 15px;
+}
+
+.faq-row:last-child {
+    border-bottom: none;
+}
+
+/* Bannière Blanche CTA */
+.cta-banner {
+    background: white;
+    width: 100%;
+    max-width: 850px;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+}
+
+.cta-banner h2 {
+    color: #0056b3;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.cta-banner p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.cta-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-primary { background-color: #007bff; color: white; }
+.btn-secondary { background-color: #4db8d3; color: white; }
+/* --- SECTION FOOTER GLOBAL --- */
+.main-footer {
+    background-color: #0087cb; /* Le bleu de l'image */
+    color: white;
+    padding: 60px 20px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    /* Crée 4 colonnes qui s'adaptent sur mobile */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+/* --- STYLE DU LOGO (VOTRE IMAGE) --- */
+.footer-logo-box {
+    margin-bottom: 20px;
+}
+
+.site-logo {
+    max-height: 55px; /* Ajuste la hauteur de ton image ici */
+    width: auto;      /* Garde les proportions */
+    display: block;
+    transition: transform 0.3s ease; /* Petit effet au survol */
+}
+
+.site-logo:hover {
+    transform: scale(1.05); /* Le logo grossit légèrement au survol */
+}
+
+/* --- TEXTES ET LISTES --- */
+.footer-desc {
+    font-size: 14px;
+    line-height: 1.6;
+    opacity: 0.85;
+    margin-bottom: 25px;
+    max-width: 260px;
+}
+
+.footer-col h3 {
+    font-size: 17px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    opacity: 0.75;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    opacity: 1;
+    padding-left: 5px; /* Petit décalage au survol */
+}
+
+/* --- NEWSLETTER (INPUT BLANC) --- */
+.newsletter-box {
+    display: flex;
+    background: white;
+    border-radius: 6px;
+    padding: 5px;
+    max-width: 280px;
+}
+
+.newsletter-box input {
+    border: none;
+    padding: 10px;
+    flex: 1;
+    outline: none;
+    font-size: 14px;
+    color: #333;
+}
+
+.newsletter-box button {
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    padding: 0 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+    width: 2%;
+    
+}
+.newsletter-box button img {
+    width: 20px; /* Ta taille choisie */
+    height: auto;
+    margin-right: 10px; /* Pousse le texte éventuel à droite */
+    margin-left: -8px;  /* Décale l'image vers la gauche du bouton */
+}
+
+.newsletter-box button:hover {
+    background-color: #003d80;
+}
+
+/* --- RÉSEAUX SOCIAUX --- */
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.social-icon:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* --- BARRE DE COPYRIGHT TOUT EN BAS --- */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    padding-top: 25px;
+    font-size: 13px;
+    opacity: 0.6;
+}

@@ -1,0 +1,478 @@
+body {
+  margin: 0;
+  padding: 0;
+  padding-top: 100px; /* Crée l'espace pour la nav-bar fixe */
+  background-image: url(bacground.jpg.jpeg);
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.navigation-links {
+    /* --- Changements pour fixer la barre --- */
+    position: fixed;   /* Fixe la barre par rapport à la fenêtre */
+    top: 10;            /* Colle la barre tout en haut */
+    left: 50%;         /* Centre horizontalement */
+    transform: translateX(-50%); /* Ajustement pour le centrage parfait */
+    z-index: 1000;     /* S'assure que la nav passe au-dessus du contenu */
+    
+    /* --- Style de la barre (on garde le même) --- */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255, 255, 255, 0.95); /* Un peu moins transparent pour la lisibilité au scroll */
+    padding: 10px 30px;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Ombre un peu plus forte pour détacher du fond */
+    
+    margin-top: 10px;  /* Petit espace au-dessus pour l'effet "flottant" */
+    width: 90%;
+    max-width: 1200px;
+}
+
+.logo {
+    height: 30px; /* Ajuste selon la taille de ton logo */
+    width: auto;
+}
+
+.links {
+    display: flex;
+    gap: 30px; /* Espace entre les liens de menu */
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-item:hover {
+    color: #0056b3; /* Change de couleur au survol */
+}
+.navigation-links {
+    margin-top: -70px; /* Ajuste cette valeur (ex: -20px) pour la faire monter */
+  
+}
+
+/* Style spécifique pour le bouton Connexion à droite */
+.btn-connexion {
+    text-decoration: none;
+    color: #0056b3;
+    border: 1px solid #0056b3;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.btn-connexion:hover {
+    background-color: #0056b3;
+    color: white;
+}
+
+.hero-container {
+    width: 100%;
+    /* On ajoute une marge en haut pour ne pas être caché par la nav fixée */
+    margin-top: 80px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Dégradé de fond bleu ciel vers blanc */
+   
+    padding-bottom: 50px;
+}
+
+/* --- Style du Texte --- */
+.text-block {
+    text-align: center;
+    max-width: 800px;
+    padding: 40px 20px;
+}
+
+.main-title {
+    color: #0077b5; /* Le bleu du titre */
+    font-size: 2.8rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 15px;
+    font-family: sans-serif;
+}
+
+.sub-title {
+    color: #0a3d62; /* Le bleu marine du texte */
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+    font-family: sans-serif;
+}
+
+/* --- Style du Bloc Image --- */
+.image-block {
+    width: 100%;
+    max-width: 600px; /* Ajuste selon la taille réelle de ton image */
+    display: flex;
+    justify-content: center;
+    padding: 0 20px;
+}
+
+.image-block img {
+    width: 100%;
+    height: auto;
+    /* Optionnel : ajoute une ombre légère pour faire ressortir le bloc */
+    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.05));
+}
+
+/* Adaptation Mobile */
+@media (max-width: 768px) {
+    .main-title { font-size: 1.8rem; }
+    .hero-container { margin-top: 60px; }
+}
+.features-grid {
+    display: grid;
+    /* Crée 2 colonnes égales */
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 20px; /* Espace entre les cartes */
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.feature-card {
+    background-color: #ffffff;
+    border-radius: 20px; /* Bords arrondis comme l'image */
+    padding: 25px;
+    display: flex;
+    align-items: flex-start; /* Aligne l'icône et le texte en haut */
+    gap: 20px;
+    /* Ombre douce pour l'effet de carte */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px); /* Petit effet au survol */
+}
+
+.icon-circle {
+    width: 50px;
+    height: 50px;
+    background-color: #eef5ff; /* Bleu très clair derrière l'icône */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0; /* Empêche le cercle de s'écraser */
+}
+
+.icon-circle img {
+    width: 24px;
+    height: auto;
+}
+
+.feature-content h3 {
+    margin: 0 0 8px 0;
+    color: #0a3d62; /* Bleu foncé pour le titre */
+    font-size: 1.1rem;
+    font-weight: 700;
+    font-family: sans-serif;
+}
+
+.feature-content p {
+    margin: 0;
+    color: #556b82; /* Gris-bleu pour le texte */
+    font-size: 0.95rem;
+    line-height: 1.5;
+    font-family: sans-serif;
+}
+
+/* --- Responsive : 1 seule colonne sur mobile --- */
+@media (max-width: 768px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.pricing-section {
+    background: radial-gradient(circle at top, #e3f2fd 0%, #ffffff 100%);
+    padding: 50px 20px;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+
+.pricing-title {
+    color: #0a3d62;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.pricing-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    width: 450px;
+    text-align: left;
+}
+
+/* En-têtes */
+.card-header {
+    padding: 15px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+}
+.free .card-header { background-color: #0077b5; }
+.premium .card-header { background-color: #64b5f6; }
+
+/* Prix */
+.price-box {
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+.price { font-size: 32px; font-weight: bold; color: #0077b5; }
+.duration { color: #888; font-size: 14px; }
+.price-box p { font-size: 13px; color: #666; margin-top: 5px; }
+
+/* Labels version */
+.version-label {
+    padding: 10px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+.free .version-label { background-color: #005c8d; }
+.premium .version-label { background-color: #4da3e9; }
+
+/* Listes */
+.features-list {
+    list-style: none;
+    padding: 20px;
+    margin: 0;
+}
+.features-list li {
+    font-size: 13px;
+    margin-bottom: 12px;
+    padding-left: 25px;
+    position: relative;
+    color: #444;
+}
+
+/* Icônes personnalisées (Cercles) */
+.features-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    color: white;
+}
+
+.check-blue::before { background-color: #0077b5; }
+.check-red::before { background-color: #ff5252; content: '✕'; }
+.check-light-blue::before { background-color: #64b5f6; }
+
+/* Infos paiement et boutons */
+.payment-info {
+    margin: 30px 0;
+    font-size: 14px;
+    background: #f1f1f1;
+    display: inline-block;
+    padding: 10px 30px;
+    border-radius: 5px;
+}
+
+.buttons-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn-primary {
+    background: #4da3e9;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-secondary {
+    background: white;
+    color: #4da3e9;
+    border: 2px solid #4da3e9;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+    .pricing-container { flex-direction: column; align-items: center; }
+}
+/* --- SECTION FOOTER GLOBAL --- */
+.main-footer {
+    background-color: #0087cb; /* Le bleu de l'image */
+    color: white;
+    padding: 60px 20px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    /* Crée 4 colonnes qui s'adaptent sur mobile */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+/* --- STYLE DU LOGO (VOTRE IMAGE) --- */
+.footer-logo-box {
+    margin-bottom: 20px;
+}
+
+.site-logo {
+    max-height: 55px; /* Ajuste la hauteur de ton image ici */
+    width: auto;      /* Garde les proportions */
+    display: block;
+    transition: transform 0.3s ease; /* Petit effet au survol */
+}
+
+.site-logo:hover {
+    transform: scale(1.05); /* Le logo grossit légèrement au survol */
+}
+
+/* --- TEXTES ET LISTES --- */
+.footer-desc {
+    font-size: 14px;
+    line-height: 1.6;
+    opacity: 0.85;
+    margin-bottom: 25px;
+    max-width: 260px;
+}
+
+.footer-col h3 {
+    font-size: 17px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    opacity: 0.75;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    opacity: 1;
+    padding-left: 5px; /* Petit décalage au survol */
+}
+
+/* --- NEWSLETTER (INPUT BLANC) --- */
+.newsletter-box {
+    display: flex;
+    background: white;
+    border-radius: 6px;
+    padding: 5px;
+    max-width: 280px;
+}
+
+.newsletter-box input {
+    border: none;
+    padding: 10px;
+    flex: 1;
+    outline: none;
+    font-size: 14px;
+    color: #333;
+}
+
+.newsletter-box button {
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    padding: 0 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+    width: 2%;
+    
+}
+.newsletter-box button img {
+    width: 20px; /* Ta taille choisie */
+    height: auto;
+    margin-right: 10px; /* Pousse le texte éventuel à droite */
+    margin-left: -8px;  /* Décale l'image vers la gauche du bouton */
+}
+
+.newsletter-box button:hover {
+    background-color: #003d80;
+}
+
+/* --- RÉSEAUX SOCIAUX --- */
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.social-icon:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* --- BARRE DE COPYRIGHT TOUT EN BAS --- */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    padding-top: 25px;
+    font-size: 13px;
+    opacity: 0.6;
+}
+
